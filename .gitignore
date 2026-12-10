@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dataset (download separately – see README)
+data/*.csv
+
+# Large generated files (re-create with spm_train.py / preprocess.py)
+outputs/X.npy
+outputs/Y.npy
+outputs/spm_corpus.txt
+outputs/checkpoints/final_model.keras
+
+# IDEs / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

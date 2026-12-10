@@ -1,0 +1,1 @@
+{"MAX_LEN": 40, "vocab_size": 16000, "pad_id": 0, "bos_id": 2, "eos_id": 3, "unk_id": 1, "tokenizer": "sentencepiece_bpe"}

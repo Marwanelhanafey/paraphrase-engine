@@ -1,0 +1,18 @@
+# Tested with Python 3.8 on Windows (TensorFlow 2.10 is the last release with native Windows GPU support)
+
+# Seq2Seq model, tokenizer and data processing
+tensorflow==2.10.1
+numpy==1.24.4
+pandas==2.0.3
+scikit-learn==1.3.2
+sentencepiece==0.2.0
+
+# BART baseline (Hugging Face)
+torch==2.4.1
+transformers==4.46.3
+
+# Evaluation metrics (BLEU, ROUGE-L, BERTScore)
+evaluate
+sacrebleu
+rouge-score
+bert-score
